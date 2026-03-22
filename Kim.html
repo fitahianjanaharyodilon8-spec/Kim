@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albums music 2k26 - Kim Berton</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background-image: url('0.jpg');
+  background-repeat: no-repeat;
+  background-size: cover; 
+  background-position: center;
+  color: #1e1e2f;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+    /* HEADER */
+    header {
+      background-image: url('M.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      color: white;
+      text-align: center;
+      padding: 2rem 1.2rem;
+      border-bottom: 5px solid #ff0000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 8vw, 3rem);
+      letter-spacing: 2px;
+      background: linear-gradient(135deg, #00ff, #ff0000);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: clamp(1rem, 4vw, 1.4rem);
+      padding: 0.8rem 1.8rem;
+      border-radius: 0px;
+      
+    }
+
+    /* MAIN conteneur */
+    main {
+      max-width: 1400px;
+      width: 90%;
+      margin: 2rem auto;
+      flex: 1;
+    }
+
+    /* Titre artiste (séparateur) */
+ 
+    /* Grille des chansons */
+    .chansons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.8rem;
+      margin: 2rem 0;
+    }
+
+    /* Carte d'une chanson */
+    .chanson {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(4px);
+      border: 2px solid white;          /* couleur corrigée */
+      border-radius: 28px;
+      padding: 1.5rem 1.2rem 1.8rem;
+      box-shadow: 0 20px 25px -12px rgb;
+      transition: transform 0.25s ease, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .chanson:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 28px 30px -8px rgba(0,0,0,0.3);
+      background: white;
+    }
+
+    .chanson h2 {
+      font-size: clamp(1.2rem, 5vw, 1.8rem);
+      font-weight: 700;
+      color: #120013;
+      text-align: center;
+    }
+
+    /* Lecteur audio responsive */
+    audio {
+      width: 100%;
+      height: 45px;
+      border-radius: 50px;
+      outline: none;
+      margin: 0.2rem 0;
+    }
+
+    /* Bouton téléchargement */
+    .btn-telecharger {
+      background: blue;
+      border: none;
+      color: white;
+      font-weight: bold;
+      font-size: clamp(1rem, 4vw, 1.3rem);
+      padding: 0.9rem 1rem;
+      border-radius: 60px;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: 2px solid transparent;
+      box-shadow: 0 6px 0 #0044aa;         /* corrigé */
+      width: 100%;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .btn-telecharger:hover {
+      background: #0000cc;
+      box-shadow: 0 3px 0 #002277;         /* corrigé */
+      transform: translateY(3px);
+      border-color: black;
+    }
+
+    a {
+      text-decoration: none;
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Adaptations mobiles */
+    @media (max-width: 500px) {
+      .chansons {
+        grid-template-columns: 1fr;
+      }
+      header p {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+      }
+      .artiste-titre {
+        font-size: 2rem;
+      }
+    }
+
+    @media (min-width: 501px) and (max-width: 850px) {
+      .chansons {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .credit {
+      text-align: center;
+      margin: 2rem 0 1rem;
+      font-style: italic;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kim Berton</h1>
+    <p style="color:red">Mon premier album 2k26</p>
+  </header>
+
+  <main>
+    <!-- Titre de l'artiste (optionnel) -->
+    <h1 style="color:red">Kim Berton</h1>
+
+    <!-- Grille contenant toutes les chansons -->
+    <section class="chansons">
+      <!-- Carte 1 -->
+      <div class="chanson">
+        <h2>Kim Berton - Mama</h2>
+        <audio controls>
+          <source src="1.mp3" type="audio/mpeg">
+          Votre navigateur ne supporte pas l'audio.
+        </audio>
+        <a href="1.mp3" download>
+          <button class="btn-telecharger">Télécharger</button>
+        </a>
+      </div>
+
+      <!-- Carte 2 -->
+      <div class="chanson">
+        <h2>Kim Berton - Degré</h2>
+        <audio controls>
+          <source src="2.mp3" type="audio/mpeg">
+        </audio>
+        <a href="2.mp3" download>
+          <button class="btn-telecharger">Télécharger</button>
+        </a>
+      </div>
+
+      <!-- Carte 3 -->
+      <div class="chanson">
+        <h2>Kim Berton feat Kim Fift - Ampiadagna</h2>
+        <audio controls>
+          <source src="3.mp3" type="audio/mpeg">
+        </audio>
+        <a href="3.mp3" download>
+          <button class="btn-telecharger">Télécharger</button>
+        </a>
+      </div>
+
+      <!-- Carte 4 -->
+      <div class="chanson">
+        <h2>Kim Berton - Comigne son</h2>
+        <audio controls>
+          <source src="7 .mp3" type="audio/mpeg">
+        </audio>
+        <a href="7 .mp3" download>
+          <button class="btn-telecharger">Télécharger</button>
+        </a>
+      </div>
+      <div class="chanson">
+        <h2>Kim Berton feat beston _ iala</h2>
+        <audio controls>
+          <source src="5.mp3" type="audio/mpeg">
+        </audio>
+        <a href="5.mp3" download>
+          <button class="btn-telecharger">Télécharger</button>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Kim Berton 2K26</p>
+  </footer>
+</body>
+</html>
